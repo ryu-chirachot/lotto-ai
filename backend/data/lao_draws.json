@@ -2,7 +2,7 @@
  "lottery": "lao",
  "source": "Synthetic uniform-random seed data (not real results)",
  "synthetic": true,
- "updated_at": "2026-12-10T01:01:25+00:00",
+ "updated_at": "2026-12-11T03:42:38+00:00",
  "draws": [
   {
    "date": "2021-01-04",
@@ -3718,6 +3718,10 @@
   },
   {
    "date": "2026-12-09",
+   "last2": "20"
+  },
+  {
+   "date": "2026-12-11",
    "last2": "20"
   }
  ]
